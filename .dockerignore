@@ -1,0 +1,39 @@
+# Newly reconstructed. Keeps the build context small and free of secrets.
+# The Dockerfile only COPYs: requirements.txt, backend/, config/, models/
+# (including models/artifacts/salary_model.joblib) and
+# data/processed/canonical_jobs.csv. Nothing below may exclude those.
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+.streamlit/
+
+# Virtual environments (venv/ is tracked in this repo's git history)
+venv/
+.venv/
+env/
+
+# Caches and bytecode
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# VCS and CI metadata
+.git/
+.gitignore
+.github/
+
+# Not part of the API image
+tests/
+docs/
+data/raw/
+data_pipeline/
+frontend_streamlit/
+scripts/
+requirements-dev.txt
+mypy.ini
+pytest.ini
+*.md
+.dockerignore

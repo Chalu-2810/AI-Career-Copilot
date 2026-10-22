@@ -1,0 +1,158 @@
+source,job_id,title,company,location,country,remote,description,skills,min_salary,max_salary,currency,experience_level,employment_type,posted_date
+stackoverflow_survey,so_0,Data Scientist,Unknown,India,India,False,,javascript;sql;typescript,92642.0,92642.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_1,Backend Developer,Unknown,Germany,Germany,False,,c#;java;javascript,53552.0,53552.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_2,Data Scientist,Unknown,Canada,Canada,False,,java;sql;typescript,68280.0,68280.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_3,Mobile Developer,Unknown,India,India,False,,go;javascript;rust,77989.0,77989.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_4,Full-stack Developer,Unknown,United States,United States,False,,java;javascript;typescript,114324.0,114324.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_5,Backend Developer,Unknown,Germany,Germany,False,,java;javascript;python,91282.0,91282.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_6,DevOps Specialist,Unknown,United States,United States,False,,c#;java;rust,84141.0,84141.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_7,Full-stack Developer,Unknown,India,India,False,,go;java;typescript,36072.0,36072.0,USD,entry,full_time,2026-10-22
+stackoverflow_survey,so_8,Frontend Developer,Unknown,Canada,Canada,False,,python;rust;sql,106767.0,106767.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_9,Data Scientist,Unknown,United Kingdom,United Kingdom,False,,go;python;sql,47659.0,47659.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_10,Full-stack Developer,Unknown,Canada,Canada,False,,javascript;sql;typescript,41185.0,41185.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_14,Frontend Developer,Unknown,Germany,Germany,False,,java;javascript;typescript,42706.0,42706.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_15,DevOps Specialist,Unknown,Germany,Germany,False,,java;sql;typescript,65355.0,65355.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_16,Full-stack Developer,Unknown,India,India,False,,c#;python;rust,39372.0,39372.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_18,Data Scientist,Unknown,Germany,Germany,False,,javascript;python;rust,90510.0,90510.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_19,Mobile Developer,Unknown,United Kingdom,United Kingdom,False,,go;java;typescript,83548.0,83548.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_20,Mobile Developer,Unknown,Germany,Germany,False,,go;javascript;rust,56465.0,56465.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_21,Data Scientist,Unknown,Germany,Germany,False,,java;javascript;sql,67356.0,67356.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_22,Backend Developer,Unknown,Canada,Canada,False,,go;java;sql,66602.0,66602.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_23,Frontend Developer,Unknown,Germany,Germany,False,,c#;go;java,107120.0,107120.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_26,Mobile Developer,Unknown,India,India,False,,go;rust;sql,57551.0,57551.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_28,Frontend Developer,Unknown,United States,United States,False,,c#;go;sql,110108.0,110108.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_29,DevOps Specialist,Unknown,United Kingdom,United Kingdom,False,,c#;go;sql,51727.0,51727.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_30,Data Scientist,Unknown,Canada,Canada,False,,c#;go;javascript,94400.0,94400.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_31,Backend Developer,Unknown,Germany,Germany,False,,java;python;rust,27476.0,27476.0,USD,entry,full_time,2026-10-22
+stackoverflow_survey,so_32,Full-stack Developer,Unknown,Canada,Canada,False,,c#;javascript;python,80267.0,80267.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_34,Data Scientist,Unknown,United Kingdom,United Kingdom,False,,rust;sql;typescript,54702.0,54702.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_35,Full-stack Developer,Unknown,United Kingdom,United Kingdom,False,,java;javascript;sql,67765.0,67765.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_38,Full-stack Developer,Unknown,United States,United States,False,,c#;go;python,51665.0,51665.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_39,Full-stack Developer,Unknown,United Kingdom,United Kingdom,False,,c#;javascript;typescript,105570.0,105570.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_40,Data Scientist,Unknown,United States,United States,False,,c#;go;javascript,30564.0,30564.0,USD,entry,full_time,2026-10-22
+stackoverflow_survey,so_41,Full-stack Developer,Unknown,India,India,False,,go;java;python,107387.0,107387.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_42,Frontend Developer,Unknown,United States,United States,False,,rust;sql;typescript,68881.0,68881.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_43,Backend Developer,Unknown,Canada,Canada,False,,go;rust;typescript,75495.0,75495.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_45,DevOps Specialist,Unknown,United States,United States,False,,javascript;sql;typescript,42084.0,42084.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_46,DevOps Specialist,Unknown,Canada,Canada,False,,go;python;sql,58279.0,58279.0,USD,senior,full_time,2026-10-22
+stackoverflow_survey,so_48,Frontend Developer,Unknown,United Kingdom,United Kingdom,False,,java;javascript;python,54080.0,54080.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_49,Frontend Developer,Unknown,Canada,Canada,False,,javascript;rust;sql,51544.0,51544.0,USD,mid,full_time,2026-10-22
+stackoverflow_survey,so_51,Data Scientist,Unknown,United States,United States,False,,javascript;python;typescript,106851.0,106851.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_54,Backend Developer,Unknown,United Kingdom,United Kingdom,False,,c#;java;javascript,73869.0,73869.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_55,Full-stack Developer,Unknown,United Kingdom,United Kingdom,False,,c#;java;javascript,38733.0,38733.0,USD,entry,full_time,2026-10-22
+stackoverflow_survey,so_56,Backend Developer,Unknown,India,India,False,,c#;javascript;rust,84922.0,84922.0,USD,lead,full_time,2026-10-22
+stackoverflow_survey,so_57,Data Scientist,Unknown,United States,United States,False,,javascript;python;sql,55532.0,55532.0,USD,mid,full_time,2026-10-22
+kaggle_job_postings,kaggle_0,Data Scientist,Company_0,Toronto,Canada,False,"Responsibilities include building and shipping products using tableau, kubernetes, docker, linux.",,54000.0,111000.0,USD,unknown,full_time,2026-10-09
+kaggle_job_postings,kaggle_1,Backend Engineer,Company_1,Toronto,Canada,False,"Responsibilities include building and shipping products using pytorch, java, python, tableau.",,109000.0,132000.0,USD,unknown,full_time,2026-09-23
+kaggle_job_postings,kaggle_2,Data Scientist,Company_2,Remote,Remote,True,"Responsibilities include building and shipping products using tensorflow, docker, tableau, excel.",,117000.0,161000.0,USD,unknown,part_time,2026-08-30
+kaggle_job_postings,kaggle_3,Cloud Architect,Company_3,New York,USA,False,"Responsibilities include building and shipping products using kubernetes, git, python, aws.",,97000.0,134000.0,USD,unknown,part_time,2026-09-09
+kaggle_job_postings,kaggle_4,Machine Learning Engineer,Company_4,London,UK,False,"Responsibilities include building and shipping products using git, react, sql, tableau.",,59000.0,75000.0,USD,unknown,contract,2026-09-07
+kaggle_job_postings,kaggle_5,DevOps Engineer,Company_5,London,UK,False,"Responsibilities include building and shipping products using git, python, tableau, spark.",,117000.0,134000.0,USD,unknown,part_time,2026-09-04
+kaggle_job_postings,kaggle_6,DevOps Engineer,Company_6,Bengaluru,India,False,"Responsibilities include building and shipping products using linux, excel, pytorch, react.",,110000.0,132000.0,USD,unknown,part_time,2026-07-24
+kaggle_job_postings,kaggle_7,Machine Learning Engineer,Company_7,Bengaluru,India,False,"Responsibilities include building and shipping products using git, kubernetes, sql, docker.",,45000.0,79000.0,USD,unknown,full_time,2026-09-17
+kaggle_job_postings,kaggle_8,Frontend Developer,Company_8,Berlin,Germany,False,"Responsibilities include building and shipping products using react, linux, docker, excel.",,86000.0,140000.0,USD,unknown,contract,2026-07-27
+kaggle_job_postings,kaggle_9,Cloud Architect,Company_9,Toronto,Canada,False,"Responsibilities include building and shipping products using excel, aws, tensorflow, docker.",,49000.0,88000.0,USD,unknown,full_time,2026-09-04
+kaggle_job_postings,kaggle_10,Machine Learning Engineer,Company_10,London,UK,False,"Responsibilities include building and shipping products using excel, react, python, docker.",,111000.0,141000.0,USD,unknown,full_time,2026-09-01
+kaggle_job_postings,kaggle_11,Machine Learning Engineer,Company_11,London,UK,False,"Responsibilities include building and shipping products using pytorch, tableau, react, docker.",,48000.0,89000.0,USD,unknown,part_time,2026-09-02
+kaggle_job_postings,kaggle_12,Frontend Developer,Company_12,Toronto,Canada,False,"Responsibilities include building and shipping products using kubernetes, aws, docker, tensorflow.",,98000.0,124000.0,USD,unknown,part_time,2026-08-09
+kaggle_job_postings,kaggle_13,Data Analyst,Company_13,Berlin,Germany,False,"Responsibilities include building and shipping products using react, docker, aws, tensorflow.",,114000.0,129000.0,USD,unknown,contract,2026-10-16
+kaggle_job_postings,kaggle_14,Frontend Developer,Company_14,Bengaluru,India,False,"Responsibilities include building and shipping products using git, excel, java, pytorch.",,59000.0,93000.0,USD,unknown,full_time,2026-09-04
+kaggle_job_postings,kaggle_15,QA Engineer,Company_15,Remote,Remote,True,"Responsibilities include building and shipping products using kubernetes, tensorflow, python, excel.",,99000.0,116000.0,USD,unknown,part_time,2026-07-27
+kaggle_job_postings,kaggle_16,Product Manager,Company_16,Remote,Remote,True,"Responsibilities include building and shipping products using sql, kubernetes, java, aws.",,74000.0,84000.0,USD,unknown,contract,2026-09-19
+kaggle_job_postings,kaggle_17,QA Engineer,Company_17,Remote,Remote,True,"Responsibilities include building and shipping products using sql, excel, kubernetes, git.",,62000.0,110000.0,USD,unknown,part_time,2026-09-27
+kaggle_job_postings,kaggle_18,Frontend Developer,Company_18,New York,USA,False,"Responsibilities include building and shipping products using tensorflow, git, linux, python.",,87000.0,117000.0,USD,unknown,part_time,2026-08-21
+kaggle_job_postings,kaggle_19,Product Manager,Company_19,Bengaluru,India,False,"Responsibilities include building and shipping products using linux, git, kubernetes, docker.",,54000.0,79000.0,USD,unknown,full_time,2026-08-11
+kaggle_job_postings,kaggle_20,Software Engineer,Company_0,Bengaluru,India,False,"Responsibilities include building and shipping products using linux, sql, tensorflow, aws.",,50000.0,102000.0,USD,unknown,full_time,2026-08-23
+kaggle_job_postings,kaggle_21,DevOps Engineer,Company_1,Remote,Remote,True,"Responsibilities include building and shipping products using tensorflow, pytorch, java, docker.",,61000.0,119000.0,USD,unknown,part_time,2026-07-26
+kaggle_job_postings,kaggle_22,Data Analyst,Company_2,New York,USA,False,"Responsibilities include building and shipping products using excel, linux, react, spark.",,79000.0,117000.0,USD,unknown,part_time,2026-10-07
+kaggle_job_postings,kaggle_23,Backend Engineer,Company_3,New York,USA,False,"Responsibilities include building and shipping products using react, python, pytorch, tensorflow.",,68000.0,115000.0,USD,unknown,full_time,2026-09-24
+kaggle_job_postings,kaggle_24,Data Scientist,Company_4,Bengaluru,India,False,"Responsibilities include building and shipping products using docker, sql, python, react.",,49000.0,91000.0,USD,unknown,full_time,2026-09-22
+kaggle_job_postings,kaggle_25,Machine Learning Engineer,Company_5,London,UK,False,"Responsibilities include building and shipping products using tensorflow, aws, tableau, pytorch.",,102000.0,142000.0,USD,unknown,part_time,2026-09-21
+kaggle_job_postings,kaggle_26,Machine Learning Engineer,Company_6,Berlin,Germany,False,"Responsibilities include building and shipping products using sql, linux, excel, java.",,92000.0,129000.0,USD,unknown,contract,2026-08-31
+kaggle_job_postings,kaggle_27,Backend Engineer,Company_7,Berlin,Germany,False,"Responsibilities include building and shipping products using python, java, tableau, react.",,46000.0,71000.0,USD,unknown,full_time,2026-09-28
+kaggle_job_postings,kaggle_28,Software Engineer,Company_8,New York,USA,False,"Responsibilities include building and shipping products using aws, java, linux, kubernetes.",,108000.0,133000.0,USD,unknown,contract,2026-10-13
+kaggle_job_postings,kaggle_29,Backend Engineer,Company_9,Berlin,Germany,False,"Responsibilities include building and shipping products using python, excel, tensorflow, linux.",,110000.0,168000.0,USD,unknown,full_time,2026-09-22
+kaggle_job_postings,kaggle_30,Software Engineer,Company_10,New York,USA,False,"Responsibilities include building and shipping products using spark, docker, java, python.",,92000.0,126000.0,USD,unknown,full_time,2026-10-22
+kaggle_job_postings,kaggle_31,Software Engineer,Company_11,Berlin,Germany,False,"Responsibilities include building and shipping products using kubernetes, java, tableau, tensorflow.",,73000.0,128000.0,USD,unknown,part_time,2026-08-21
+kaggle_job_postings,kaggle_32,DevOps Engineer,Company_12,New York,USA,False,"Responsibilities include building and shipping products using docker, python, pytorch, tensorflow.",,64000.0,121000.0,USD,unknown,full_time,2026-09-12
+kaggle_job_postings,kaggle_33,Cloud Architect,Company_13,Bengaluru,India,False,"Responsibilities include building and shipping products using spark, tensorflow, git, aws.",,46000.0,88000.0,USD,unknown,full_time,2026-10-12
+kaggle_job_postings,kaggle_34,Cloud Architect,Company_14,New York,USA,False,"Responsibilities include building and shipping products using sql, excel, docker, java.",,48000.0,94000.0,USD,unknown,full_time,2026-09-21
+kaggle_job_postings,kaggle_35,Data Scientist,Company_15,Remote,Remote,True,"Responsibilities include building and shipping products using pytorch, sql, java, excel.",,116000.0,162000.0,USD,unknown,part_time,2026-08-17
+kaggle_job_postings,kaggle_36,Machine Learning Engineer,Company_16,London,UK,False,"Responsibilities include building and shipping products using excel, tableau, react, docker.",,73000.0,108000.0,USD,unknown,contract,2026-10-06
+kaggle_job_postings,kaggle_37,Software Engineer,Company_17,Toronto,Canada,False,"Responsibilities include building and shipping products using react, git, sql, python.",,78000.0,127000.0,USD,unknown,contract,2026-08-11
+kaggle_job_postings,kaggle_38,QA Engineer,Company_18,Bengaluru,India,False,"Responsibilities include building and shipping products using docker, tensorflow, kubernetes, aws.",,49000.0,63000.0,USD,unknown,contract,2026-09-21
+kaggle_job_postings,kaggle_39,Frontend Developer,Company_19,London,UK,False,"Responsibilities include building and shipping products using spark, tensorflow, tableau, kubernetes.",,76000.0,127000.0,USD,unknown,part_time,2026-08-16
+kaggle_job_postings,kaggle_40,DevOps Engineer,Company_0,Bengaluru,India,False,"Responsibilities include building and shipping products using excel, sql, aws, kubernetes.",,110000.0,126000.0,USD,unknown,full_time,2026-08-13
+kaggle_job_postings,kaggle_41,DevOps Engineer,Company_1,New York,USA,False,"Responsibilities include building and shipping products using pytorch, docker, tableau, react.",,74000.0,127000.0,USD,unknown,full_time,2026-08-02
+kaggle_job_postings,kaggle_42,Software Engineer,Company_2,London,UK,False,"Responsibilities include building and shipping products using kubernetes, python, sql, excel.",,104000.0,131000.0,USD,unknown,contract,2026-10-17
+kaggle_job_postings,kaggle_43,Frontend Developer,Company_3,Bengaluru,India,False,"Responsibilities include building and shipping products using excel, kubernetes, aws, spark.",,82000.0,137000.0,USD,unknown,part_time,2026-08-29
+kaggle_job_postings,kaggle_44,Backend Engineer,Company_4,Remote,Remote,True,"Responsibilities include building and shipping products using sql, tableau, aws, tensorflow.",,41000.0,74000.0,USD,unknown,full_time,2026-08-09
+kaggle_job_postings,kaggle_45,Data Analyst,Company_5,Remote,Remote,True,"Responsibilities include building and shipping products using aws, python, kubernetes, react.",,58000.0,90000.0,USD,unknown,full_time,2026-09-26
+kaggle_job_postings,kaggle_46,Backend Engineer,Company_6,Toronto,Canada,False,"Responsibilities include building and shipping products using react, git, tensorflow, java.",,71000.0,128000.0,USD,unknown,part_time,2026-10-03
+kaggle_job_postings,kaggle_47,Frontend Developer,Company_7,New York,USA,False,"Responsibilities include building and shipping products using java, python, aws, react.",,60000.0,112000.0,USD,unknown,contract,2026-09-21
+kaggle_job_postings,kaggle_48,Backend Engineer,Company_8,London,UK,False,"Responsibilities include building and shipping products using java, python, spark, docker.",,60000.0,99000.0,USD,unknown,full_time,2026-09-08
+kaggle_job_postings,kaggle_49,Machine Learning Engineer,Company_9,London,UK,False,"Responsibilities include building and shipping products using python, excel, docker, java.",,69000.0,96000.0,USD,unknown,contract,2026-10-14
+kaggle_job_postings,kaggle_50,QA Engineer,Company_10,London,UK,False,"Responsibilities include building and shipping products using java, excel, tensorflow, react.",,84000.0,101000.0,USD,unknown,full_time,2026-09-19
+kaggle_job_postings,kaggle_51,DevOps Engineer,Company_11,New York,USA,False,"Responsibilities include building and shipping products using python, sql, pytorch, java.",,114000.0,170000.0,USD,unknown,contract,2026-09-12
+kaggle_job_postings,kaggle_52,QA Engineer,Company_12,Berlin,Germany,False,"Responsibilities include building and shipping products using sql, java, pytorch, docker.",,117000.0,129000.0,USD,unknown,contract,2026-07-24
+kaggle_job_postings,kaggle_53,QA Engineer,Company_13,Berlin,Germany,False,"Responsibilities include building and shipping products using git, tensorflow, excel, tableau.",,40000.0,73000.0,USD,unknown,full_time,2026-08-28
+kaggle_job_postings,kaggle_54,Cloud Architect,Company_14,Bengaluru,India,False,"Responsibilities include building and shipping products using react, excel, sql, kubernetes.",,82000.0,111000.0,USD,unknown,part_time,2026-07-29
+kaggle_job_postings,kaggle_55,Data Analyst,Company_15,Berlin,Germany,False,"Responsibilities include building and shipping products using tableau, kubernetes, tensorflow, aws.",,81000.0,117000.0,USD,unknown,full_time,2026-07-29
+kaggle_job_postings,kaggle_56,Cloud Architect,Company_16,Berlin,Germany,False,"Responsibilities include building and shipping products using pytorch, kubernetes, java, tensorflow.",,62000.0,91000.0,USD,unknown,full_time,2026-09-16
+kaggle_job_postings,kaggle_57,Cloud Architect,Company_17,New York,USA,False,"Responsibilities include building and shipping products using pytorch, excel, react, spark.",,95000.0,133000.0,USD,unknown,contract,2026-07-28
+kaggle_job_postings,kaggle_58,Software Engineer,Company_18,New York,USA,False,"Responsibilities include building and shipping products using git, linux, tableau, aws.",,105000.0,120000.0,USD,unknown,part_time,2026-09-16
+kaggle_job_postings,kaggle_59,Product Manager,Company_19,Remote,Remote,True,"Responsibilities include building and shipping products using sql, git, docker, excel.",,119000.0,143000.0,USD,unknown,contract,2026-09-27
+salary_survey,salary_0,Data Engineer,Unknown,DE,DE,False,,,121329.0,121329.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_1,Research Scientist,Unknown,US,US,True,,,46982.0,46982.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_2,Research Scientist,Unknown,IN,IN,False,,,36228.0,36228.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_3,Data Analyst,Unknown,US,US,False,,,147886.0,147886.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_4,Data Scientist,Unknown,CA,CA,False,,,144056.0,144056.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_5,Research Scientist,Unknown,CA,CA,False,,,47998.0,47998.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_6,Data Scientist,Unknown,CA,CA,False,,,93130.0,93130.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_7,Data Analyst,Unknown,IN,IN,False,,,117717.0,117717.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_8,Research Scientist,Unknown,IN,IN,True,,,103376.0,103376.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_9,ML Engineer,Unknown,US,US,True,,,82948.0,82948.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_11,Analytics Manager,Unknown,CA,CA,True,,,154011.0,154011.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_12,Research Scientist,Unknown,DE,DE,True,,,151848.0,151848.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_13,Data Engineer,Unknown,IN,IN,True,,,67682.0,67682.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_14,Research Scientist,Unknown,DE,DE,True,,,128676.0,128676.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_15,ML Engineer,Unknown,CA,CA,False,,,142398.0,142398.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_16,Data Engineer,Unknown,GB,GB,True,,,144980.0,144980.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_17,Data Scientist,Unknown,US,US,True,,,165053.0,165053.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_18,ML Engineer,Unknown,GB,GB,True,,,119476.0,119476.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_20,Data Scientist,Unknown,GB,GB,True,,,56205.0,56205.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_21,ML Engineer,Unknown,DE,DE,True,,,169066.0,169066.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_22,Data Scientist,Unknown,DE,DE,False,,,111647.0,111647.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_23,Data Analyst,Unknown,US,US,True,,,42150.0,42150.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_24,Analytics Manager,Unknown,IN,IN,True,,,78038.0,78038.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_25,Data Scientist,Unknown,IN,IN,True,,,154718.0,154718.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_27,Analytics Manager,Unknown,DE,DE,True,,,111756.0,111756.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_28,Data Engineer,Unknown,IN,IN,False,,,142719.0,142719.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_30,ML Engineer,Unknown,GB,GB,False,,,65134.0,65134.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_31,Research Scientist,Unknown,GB,GB,True,,,159982.0,159982.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_32,Data Engineer,Unknown,CA,CA,True,,,120237.0,120237.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_33,Data Analyst,Unknown,CA,CA,True,,,47857.0,47857.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_36,Data Engineer,Unknown,US,US,True,,,151142.0,151142.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_37,Data Scientist,Unknown,US,US,False,,,53572.0,53572.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_38,ML Engineer,Unknown,CA,CA,False,,,35835.0,35835.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_39,Research Scientist,Unknown,DE,DE,True,,,69867.0,69867.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_40,ML Engineer,Unknown,CA,CA,True,,,111932.0,111932.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_41,Data Scientist,Unknown,DE,DE,True,,,50269.0,50269.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_42,ML Engineer,Unknown,US,US,False,,,144722.0,144722.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_43,Analytics Manager,Unknown,GB,GB,True,,,115683.0,115683.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_44,Research Scientist,Unknown,US,US,True,,,71724.0,71724.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_46,Analytics Manager,Unknown,US,US,True,,,122812.0,122812.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_47,Data Engineer,Unknown,GB,GB,False,,,125294.0,125294.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_48,Analytics Manager,Unknown,IN,IN,False,,,120094.0,120094.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_49,Data Analyst,Unknown,IN,IN,True,,,71550.0,71550.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_51,ML Engineer,Unknown,IN,IN,True,,,162692.0,162692.0,USD,lead,full_time,2026-10-22
+salary_survey,salary_52,Data Analyst,Unknown,GB,GB,False,,,111948.0,111948.0,USD,senior,full_time,2026-10-22
+salary_survey,salary_53,Data Scientist,Unknown,IN,IN,False,,,80403.0,80403.0,USD,mid,full_time,2026-10-22
+salary_survey,salary_55,Data Analyst,Unknown,GB,GB,True,,,61202.0,61202.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_56,Analytics Manager,Unknown,US,US,True,,,64811.0,64811.0,USD,entry,full_time,2026-10-22
+salary_survey,salary_59,Analytics Manager,Unknown,IN,IN,False,,,40570.0,40570.0,USD,entry,full_time,2026-10-22
+onet,onet_13-1111.00,Management Analysts,Unknown,Unknown,USA,False,O*NET reference occupation profile.,active learning;complex problem solving;critical thinking;mathematics;quality control analysis,,,USD,unknown,full_time,2026-10-22
+onet,onet_15-1232.00,Computer User Support Specialists,Unknown,Unknown,USA,False,O*NET reference occupation profile.,active learning;complex problem solving;critical thinking;operations analysis;programming;quality control analysis,,,USD,unknown,full_time,2026-10-22
+onet,onet_15-1242.00,Database Administrators,Unknown,Unknown,USA,False,O*NET reference occupation profile.,complex problem solving;mathematics;programming,,,USD,unknown,full_time,2026-10-22
+onet,onet_15-1252.00,Software Developers,Unknown,Unknown,USA,False,O*NET reference occupation profile.,active learning;operations analysis;programming;quality control analysis;systems analysis,,,USD,unknown,full_time,2026-10-22
+onet,onet_15-2051.00,Data Scientists,Unknown,Unknown,USA,False,O*NET reference occupation profile.,active learning;complex problem solving;mathematics;operations analysis;programming;quality control analysis;systems analysis,,,USD,unknown,full_time,2026-10-22

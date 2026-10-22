@@ -1,0 +1,40 @@
+# Newly reconstructed (Story 1 original lost; see docs). Covers what this
+# repository actually generates locally.
+
+# Secrets and local environment files. Only the template is tracked.
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments. NOTE: a Windows venv/ was already committed in this
+# repository's history; ignoring it does NOT untrack it (see TD-GITREPO-01).
+venv/
+.venv/
+env/
+
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test, coverage and type-check caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated at Docker build time from requirements.txt (see Dockerfile)
+requirements-api.txt
+
+# Deliberately NOT ignored (required by the app and the Docker image):
+#   models/artifacts/salary_model.joblib
+#   data/processed/canonical_jobs.csv
