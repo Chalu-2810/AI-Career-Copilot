@@ -1,4 +1,5 @@
 # AI Career Copilot
+DEMO : https://ai-career-copilot-5ur5aqkifbp8al3luvbq5r.streamlit.app/
 
 An end-to-end ML application for job seekers: salary prediction, ATS resume scoring, and resume upload, served through a FastAPI backend with a Streamlit UI. Originally built as a data pipeline + ML + web app demo, then taken through a deliberate, incrementally-reviewed modernization effort (documented in full in [`docs/ENGINEERING_JOURNAL.md`](docs/ENGINEERING_JOURNAL.md)) covering authentication, configuration architecture, automated testing, and container/CI hardening.
 
